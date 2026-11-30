@@ -1,14 +1,18 @@
-# SYRI | Shih çfarë po ndodh pranë teje
+<h1 align="center">SYRI</h1>
+
+<p align="center"><strong>Shih çfarë po ndodh pranë teje.</strong></p>
+
+<p align="center">
+  <a href="https://syri-b4a.pages.dev/"><img src="https://img.shields.io/badge/Vizito-faqen%20zyrtare-b9f56b?style=for-the-badge&logo=googlechrome&logoColor=09201c" alt="Vizito faqen zyrtare të SYRI"></a>
+  <a href="https://github.com/pieroboseta/SYRI/releases/latest/download/app-release.apk"><img src="https://img.shields.io/badge/Shkarko-p%C3%ABr%20Android-9ed9ff?style=for-the-badge&logo=android&logoColor=09201c" alt="Shkarko SYRI për Android"></a>
+  <a href="https://syri-app.pages.dev/"><img src="https://img.shields.io/badge/Hap-aplikacionin%20online-ffd88a?style=for-the-badge&logo=apple&logoColor=09201c" alt="Hap aplikacionin online në iPhone ose PC"></a>
+</p>
+
+<p align="center"><a href="https://syri-b4a.pages.dev/">syri-b4a.pages.dev</a> · <a href="https://syri-app.pages.dev/">Web app për iPhone dhe PC</a></p>
 
 Lajmet, alarmet, moti, transporti dhe ngjarjet në një hartë. Zgjidh qytetin, hap atë që të intereson dhe shko te burimi origjinal kur do të lexosh më shumë. SYRI mbulon Shqipërinë, Kosovën, Malin e Zi dhe Maqedoninë e Veriut.
 
 **Falas, pa llogari dhe pa reklama pop-up bezdisëse.**
-
-<p align="center">
-  <a href="https://github.com/pieroboseta/SYRI/releases/latest/download/app-release.apk"><img src="https://img.shields.io/badge/Shkarko-p%C3%ABr%20Android-b9f56b?style=for-the-badge&logo=android&logoColor=09201c" alt="Shkarko SYRI për Android"></a>
-  <a href="https://syri-app.pages.dev/"><img src="https://img.shields.io/badge/Hap-n%C3%AB%20iPhone%20%2F%20PC-9ed9ff?style=for-the-badge&logo=apple&logoColor=09201c" alt="Hap SYRI në iPhone ose PC"></a>
-  <a href="https://syri-b4a.pages.dev/"><img src="https://img.shields.io/badge/Shiko-faqen%20e%20SYRI-ffd88a?style=for-the-badge" alt="Shiko faqen e SYRI"></a>
-</p>
 
 ## Çfarë gjen në SYRI
 
